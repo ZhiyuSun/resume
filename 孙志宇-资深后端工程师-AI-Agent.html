@@ -110,6 +110,10 @@ a:hover, a:focus-visible { text-decoration: underline; }
 }
 
 @media print {
+  .page + .page li { margin-bottom: 4px; }
+  .page + .page .group { margin-top: 8px; }
+  .early { margin-top: 10px; padding-top: 9px; }
+  .page + .page section + section { margin-top: 12px; }
   .page + .page { break-before: page; }
   body { background: #fff; }
   .page { width: auto; margin: 0; padding: 0; box-shadow: none; }
@@ -173,7 +177,7 @@ a:hover, a:focus-visible { text-decoration: underline; }
 
     <h3 class="group">花生 Agent｜AI 视频创作与模型路由</h3>
     <ul>
-      <li><b>工具网关</b>制定统一调用规范，接入音频切分、语音合成（TTS）等 <span class="num">10+</span> 项能力，上线时工具网关达数百 QPS。</li>
+      <li><b>工具网关</b>制定统一调用规范，接入音频切分、语音合成（TTS）等 <span class="num">10+</span> 项能力，上线时调用量达数百 QPS。</li>
       <li><b>模型路由</b>用可配置的决策树选择模型并设置调用参数。例如，按会员身份区分请求，为 VIP 用户匹配生成质量更高的模型。调整路由策略无需重新发版。</li>
       <li><b>计费与监控</b>设计固定扣费、倍率计费和动态白名单规则，监控积分扣费、服务可用性及任务排队耗时。</li>
     </ul>
@@ -202,9 +206,10 @@ a:hover, a:focus-visible { text-decoration: underline; }
       <li><b>服务整合</b>梳理创作生态的服务依赖，下线闲置服务、合并低流量服务，人均维护服务数由 13 个降至 7 个。</li>
     </ul>
 
-    <h3 class="group">视频原创保护</h3>
+    <h3 class="group">原创保护与创作中心服务</h3>
     <ul>
       <li><b>侵权筛查与审核分流</b>对接视频相似度模型，结合音视频双向重合比例、作者保护资格与稿件状态，筛选疑似侵权稿件，按规则转人工标注或通知作者，并支持审核回查。</li>
+      <li><b>创作中心</b>参与创作首页、创作灵感及创作数据服务的后端研发。</li>
     </ul>
   </div>
 
