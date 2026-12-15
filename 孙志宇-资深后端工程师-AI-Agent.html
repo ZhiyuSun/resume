@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>孙志宇｜资深后端工程师｜AI Agent 平台与应用开发</title>
+<style>
+@page { size: A4; margin: 15mm 16mm 14mm; }
+* { box-sizing: border-box; }
+:root {
+  --ink: #1d2228;
+  --body: #2e353d;
+  --muted: #4f5d69;
+  --faint: #5f6c79;
+  --rule: #dfe3e7;
+  --accent: #155e75;
+  --accent-soft: #eaf3f6;
+}
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  margin: 0;
+  background: #eceff2;
+  color: var(--body);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  font-size: 13px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+.page {
+  width: 210mm;
+  margin: 20px auto;
+  padding: 15mm 16mm 14mm;
+  background: #fff;
+  box-shadow: 0 2px 18px rgba(0,0,0,.08);
+}
+
+/* ---------- header ---------- */
+header {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  padding-bottom: 12px; margin-bottom: 4px;
+  border-bottom: 2px solid var(--ink);
+}
+.name { margin: 0; font-size: 30px; font-weight: 700; letter-spacing: 3px; color: var(--ink); line-height: 1.1; }
+.title { margin-top: 8px; font-size: 15px; font-weight: 600; color: var(--accent); }
+.meta { margin-top: 4px; font-size: 12.5px; color: var(--muted); }
+.contact { text-align: right; font-size: 12.5px; color: var(--muted); line-height: 1.75; }
+.contact .tel { color: var(--ink); font-weight: 600; }
+
+/* ---------- sections ---------- */
+section { margin-top: 16px; }
+h2 {
+  display: flex; align-items: center; gap: 10px;
+  margin: 0 0 8px;
+  font-size: 15px; font-weight: 700; letter-spacing: 2px; color: var(--ink);
+}
+h2::before { content: ""; width: 4px; height: 15px; background: var(--accent); border-radius: 1px; }
+h2::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
+
+ul { margin: 0; padding-left: 16px; }
+li { margin: 0 0 5px; text-align: justify; }
+li::marker { color: var(--accent); }
+li b { color: var(--ink); font-weight: 650; }
+.num { font-weight: 700; color: var(--accent); }
+
+/* ---------- skills ---------- */
+.skills { display: grid; grid-template-columns: 92px 1fr; row-gap: 4px; margin: 0; }
+.skills dt { color: var(--muted); font-weight: 600; }
+.skills dd { margin: 0; }
+
+/* ---------- entries ---------- */
+.entry + .entry { margin-top: 14px; }
+.entry-head { display: flex; align-items: baseline; gap: 10px; }
+.org { font-size: 14.5px; font-weight: 700; color: var(--ink); }
+.role { font-size: 13px; font-weight: 600; color: var(--muted); }
+.date { margin-left: auto; font-size: 12.5px; color: var(--faint); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.sub { margin: 2px 0 6px; font-size: 12.5px; color: var(--faint); }
+.group {
+  display: block; width: fit-content; margin: 8px 0 5px; padding: 1px 8px;
+  background: var(--accent-soft); color: var(--accent);
+  font-size: 13px; font-weight: 650; border-radius: 3px;
+}
+.sub + .group { margin-top: 2px; }
+.desc { margin: 3px 0 0; }
+.intro { margin: 0 0 5px; color: var(--muted); }
+.link { color: var(--accent); text-decoration: none; font-size: 12.5px; }
+
+/* compact list of earlier jobs */
+.early { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--rule); }
+.early .entry + .entry { margin-top: 9px; }
+.early .org { font-size: 14px; }
+
+
+li b { margin-right: .6em; }
+.num { white-space: nowrap; }
+.contact a { color: inherit; text-decoration: none; }
+a:hover, a:focus-visible { text-decoration: underline; }
+.page > section:first-child { margin-top: 0; }
+.continuation { padding-bottom: 6px; border-bottom: 1px solid var(--rule); }
+.project { margin-top: 5px; }
+.group { margin-top: 11px; }
+@media screen and (max-width: 810px) {
+  .page { margin: 0 auto; padding: 24px 5vw; width: 100%; box-shadow: none; }
+  .page + .page { padding-top: 0; }
+  header, .entry-head { flex-wrap: wrap; gap: 4px 10px; }
+  .contact { margin-top: 6px; text-align: left; }
+  .date { margin-left: 0; }
+  .continuation { display: none; }
+  li { text-align: left; }
+  .link { overflow-wrap: anywhere; }
+}
+
+@media print {
+  .page + .page { break-before: page; }
+  body { background: #fff; }
+  .page { width: auto; margin: 0; padding: 0; box-shadow: none; }
+  .entry-head, h2, .group, .intro { break-after: avoid; }
+  li, .early .entry { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div>
+    <h1 class="name">孙志宇</h1>
+    <div class="title">资深后端工程师｜AI Agent 平台与应用开发</div>
+    <div class="meta">近 10 年服务端研发经验 · 复旦大学本科 · 期望城市：上海</div>
+  </div>
+  <div class="contact">
+    <div><span class="tel"><a href="tel:+8618818265882">188 1826 5882</a></span>（微信同号）</div>
+    <div><a href="mailto:sunzhiyu94@163.com">sunzhiyu94@163.com</a></div>
+    <div><a href="https://github.com/ZhiyuSun">github.com/ZhiyuSun</a></div>
+  </div>
+</header>
+
+<section>
+  <h2>核心优势</h2>
+  <ul>
+    <li><b>AI Agent 产品研发</b>在 B 站参与两款 Agent 产品研发，负责「小 B」的 MCP 网关与创作数据工具，为「花生」开发工具网关与模型路由引擎，设计积分计费规则。</li>
+    <li><b>创作任务平台</b>负责核心后端研发，覆盖<span class="num">百万</span> UP 主，支持多活动并行投放与跨 <span class="num">100</span> 张分表结算。</li>
+    <li><b>大规模存储迁移</b>主导 <span class="num">70+</span> 张表的存储迁移，回收 <span class="num">86 TB</span> 存储空间，迁移后服务接口可用性达到 <span class="num">99.99%</span>。</li>
+    <li><b>跨团队技术治理</b>牵头协调 <span class="num">10+</span> 个业务团队迁移应用依赖，整合创作生态服务，服务数从 <span class="num">56</span> 个降至 <span class="num">25</span> 个。</li>
+  </ul>
+</section>
+
+<section>
+  <h2>专业技能</h2>
+  <dl class="skills">
+    <dt>编程语言</dt><dd>Go / Python / Java</dd>
+    <dt>AI 工程</dt><dd>MCP / Function Calling / Agent Runtime / 模型路由与降级 / 结构化输出校验</dd>
+    <dt>分布式系统</dt><dd>gRPC / 消息驱动 / 任务调度 / 幂等与补偿 / 服务治理 / 可观测性</dd>
+    <dt>数据与中间件</dt><dd>MySQL 分库分表 / Redis / Elasticsearch / Kafka</dd>
+    <dt>工程实践</dt><dd>Linux / Docker / CI/CD / AWS / Claude Code / Codex</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>工作经历</h2>
+  <div class="entry">
+    <div class="entry-head"><span class="org">哔哩哔哩（bilibili）</span><span class="role">资深开发工程师</span><span class="date">2021.08 — 2026.09</span></div>
+    <div class="sub">用户技术中心 · 创作生态技术部</div>
+
+    <h3 class="group">小 B Agent｜AI 创作助手与 MCP 网关</h3>
+    <p class="intro">为 UP 主提供稿件诊断和粉丝分析。Go 路由服务调度用户沙箱内的 Claude Code，通过 MCP 网关获取创作数据。</p>
+    <ul>
+      <li><b>MCP 网关</b>用 Go 设计并实现独立网关，统一接入稿件、播放、观众流失及粉丝分析等业务服务。首版提供 <span class="num">16 个工具</span>，支持按需查询指标口径。</li>
+      <li><b>数据访问控制</b>在网关校验沙箱传递的 JWT，以登录身份约束模型传入的用户 ID，并反查稿件归属，防止模型误传他人稿件 ID 时越权取数。</li>
+      <li><b>稿件诊断工具</b>按视频分区、时长和作者粉丝量级选取对比基准，让模型一次调用即可比较本稿与同类稿件的观众留存曲线。标记尚未产出的指标，降低模型将缺失值误读为零的风险。</li>
+      <li><b>长耗时工具异步化</b>将弹幕导出拆为任务提交与状态查询，基于 Redis 和消息队列实现异步执行，处理投递失败、重复消息、下游重试及任务超时。</li>
+      <li><b>用户准入与灰度发布</b>为控制沙箱运行成本，按入口和用户群分批开放，按用户 ID 稳定分桶，结合实时投稿事件与离线人群名单更新准入资格。</li>
+    </ul>
+
+    <h3 class="group">花生 Agent｜AI 视频创作与模型路由</h3>
+    <ul>
+      <li><b>工具网关</b>制定统一调用规范，接入音频切分、语音合成（TTS）等 <span class="num">10+</span> 项能力，上线时工具网关达数百 QPS。</li>
+      <li><b>模型路由</b>用可配置的决策树选择模型并设置调用参数。例如，按会员身份区分请求，为 VIP 用户匹配生成质量更高的模型。调整路由策略无需重新发版。</li>
+      <li><b>计费与监控</b>设计固定扣费、倍率计费和动态白名单规则，监控积分扣费、服务可用性及任务排队耗时。</li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<div class="page">
+<section class="continued">
+  <div class="entry">
+    <div class="entry-head continuation"><span class="org">哔哩哔哩（bilibili）</span><span class="role">创作生态技术部 · 工作经历（续）</span></div>
+    <h3 class="group">创作任务平台</h3>
+    <p class="intro">负责新手成长、星计划、万粉冲刺等活动的任务投放、进度计算和结算，支持多种激励策略并行运行。</p>
+    <ul>
+      <li><b>任务规则与个性化目标</b>将人群准入、活动互斥、频控和任务依赖抽象为可组合的 JSON 规则，新增策略无需扩展后台配置字段。接入离线模型生成个性化目标，绑定任务时保存目标快照。</li>
+      <li><b>结算时效与成本</b>上游每秒产生数十万条播放事件。采用实时统计投稿、定时批量更新播放量的方案，避免逐条处理播放事件。对 3 日播放量等指标，观察期满后再判定是否达标。</li>
+      <li><b>任务漏算补偿</b>投稿事件早于任务绑定时，消息已被消费却无法关联任务。绑定任务时回查活动生效以来的投稿，与实时记录去重后补算进度。</li>
+      <li><b>批量结算</b>封装通用分表扫描工具，对 <span class="num">100</span> 张用户任务表分级控制并发，按主键游标分页，再按稿件所在分表归并批查，控制数据库与下游服务负载。</li>
+      <li><b>实验与转化分析</b>通过父子 A/B 实验分别衡量活动整体收益和单项策略效果，每日自动汇总实验数据。建立绑定、触达、结算、领奖四阶段漏斗，替代产品和运营团队每周手动取数。</li>
+    </ul>
+
+    <h3 class="group">存储迁移与跨团队服务治理</h3>
+    <ul>
+      <li><b>存储迁移</b>主导将创作数据中心 <span class="num">70+</span> 张 TiDB 表迁至自研 KV 存储。在数据访问层引入适配器，支持按表、按用户灰度切换与回切，通过双写一致性校验和流量回归验证迁移结果。</li>
+      <li><b>跨部门依赖迁移</b>先完成创作中心 <span class="num">70+</span> 个场景的人群服务迁移，再推广方案，推动 <span class="num">10+</span> 个业务团队的 <span class="num">50+</span> 个应用完成替换，历时近一年下线 5 个底层服务。</li>
+      <li><b>服务整合</b>梳理创作生态的服务依赖，下线闲置服务、合并低流量服务，人均维护服务数由 13 个降至 7 个。</li>
+    </ul>
+
+    <h3 class="group">视频原创保护</h3>
+    <ul>
+      <li><b>侵权筛查与审核分流</b>对接视频相似度模型，结合音视频双向重合比例、作者保护资格与稿件状态，筛选疑似侵权稿件，按规则转人工标注或通知作者，并支持审核回查。</li>
+    </ul>
+  </div>
+
+  <div class="early">
+    <div class="entry">
+      <div class="entry-head"><span class="org">贝壳找房</span><span class="role">软件开发工程师（Java / Python）</span><span class="date">2019.12 — 2021.06</span></div>
+      <p class="desc">用 Spring Cloud 开发微服务门户的流程中心与数据隔离模块，用 Django 和 React 实现财务工单与凭证存储。</p>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="org">嘉为科技</span><span class="role">运维开发工程师 · 腾讯蓝鲸监控 Python 后端</span><span class="date">2019.05 — 2019.11</span></div>
+    </div>
+    <div class="entry">
+      <div class="entry-head"><span class="org">TP-LINK</span><span class="role">软件开发工程师（持续发布平台负责人）</span><span class="date">2016.07 — 2018.12</span></div>
+      <p class="desc">主导部门持续发布平台（Django + Celery + Ansible，对接 Jenkins 与 AWS），覆盖数十个应用。</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>个人项目</h2>
+  <div class="entry">
+    <div class="entry-head"><span class="org">video-agent</span><span class="role">个人开源 · Python</span><a class="link" href="https://github.com/ZhiyuSun/video-agent">github.com/ZhiyuSun/video-agent</a><span class="date">2026.11 — 至今</span></div>
+    <ul class="project">
+      <li><b>Agent 运行时</b>独立开发短视频生成运行时，支持分镜校验与自动修复、主备模型切换和付费次数控制。配音中断后按原任务号恢复，扣费状态不明时暂停自动重试，降低重复付费风险。</li>
+      <li><b>长视频高光剪辑</b>按 Token 预算在字幕边界切分 ASR 转写文本，提取高光候选。结合上下文检查片段首尾是否完整，调整切点并复审后，由 FFmpeg 输出成片。</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>教育背景</h2>
+  <div class="entry-head"><span class="org">复旦大学</span><span class="role">通信工程 · 本科</span><span class="date">2012.09 — 2016.07</span></div>
+</section>
+
+</div>
+</body>
+</html>
